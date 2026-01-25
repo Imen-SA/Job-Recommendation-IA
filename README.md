@@ -1,9 +1,9 @@
 <h1 align="center">
-🚀 NLP Job Market Intelligence
+NLP Job Market Intelligence
 </h1>
 
 <h3 align="center">
-🔍 Analyse intelligente du marché de l’emploi par NLP, Graphes & Clustering
+ Analyse intelligente du marché de l’emploi par NLP, Graphes & Clustering
 </h3>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <hr/>
 
-<h2>🧠 Objectif du projet</h2>
+<h2>Objectif du projet</h2>
 
 <p>
 Ce projet vise à analyser <b>le marché de l’emploi international</b> à l’aide de techniques
@@ -24,10 +24,10 @@ avancées combinant :
 </p>
 
 <ul>
-  <li>🧠 <b>NLP avancé</b> (Transformers, NER, embeddings sémantiques)</li>
-  <li>🌐 <b>Sources multiples</b> (HuggingFace, Indeed, LinkedIn)</li>
-  <li>📊 <b>Clustering non supervisé</b></li>
-  <li>🧩 <b>Graphes bipartis et hétérogènes</b></li>
+  <li> <b>NLP avancé</b> (Transformers, NER, embeddings sémantiques)</li>
+  <li> <b>Sources multiples</b> (HuggingFace, Indeed, LinkedIn)</li>
+  <li> <b>Clustering non supervisé</b></li>
+  <li> <b>Graphes bipartis et hétérogènes</b></li>
 </ul>
 
 <blockquote>
